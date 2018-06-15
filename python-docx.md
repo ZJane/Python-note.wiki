@@ -1,3 +1,4 @@
+```
 from win32com import client as wc
 def doc2docx(file,newFile):
     word = wc.Dispatch("Word.Application")
